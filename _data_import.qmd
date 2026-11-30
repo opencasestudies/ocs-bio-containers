@@ -383,7 +383,7 @@ To run the script to fetch the data in the running container, follow these steps
 :::{.panel-tabset}
 ##### Docker Desktop
 
-* Navigate to the "Exec" tab (along the top of of the running container) if you are not already there. 
+* Navigate to the "Exec" tab (along the top of the running container) if you are not already there. 
 * Enter the following command to navigate to the scripts directory (`cd` stands for "change directory") and press the return / enter key.
 
 ```{.bash}
