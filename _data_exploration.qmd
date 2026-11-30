@@ -170,7 +170,7 @@ Now let's take a look at the data we extracted a bit more deeply than before. We
 ##### Docker Desktop
 
 
-* Navigate to the "Exec" tab (along the top of of the running container) if you are not already there. 
+* Navigate to the "Exec" tab (along the top of the running container) if you are not already there. 
 * Enter the following command and press the return / enter key.
 
 ```{.bash}

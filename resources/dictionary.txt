@@ -13,7 +13,7 @@ avataaars
 Benchmarking
 bioocs
 BioOCS
-bioconductor
+Bioconductor
 Bioinformatics
 Biomarker
 biomolecules
