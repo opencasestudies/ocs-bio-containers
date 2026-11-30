@@ -182,7 +182,7 @@ The `data` and `results` directories as well as their subdirectories are automat
 
 ##### Option A: Download a .zip file
 
-Use this link to [download the analysis scripts](https://github.com/opencasestudies/ocs-bio-containers/raw/refs/heads/main/resources/ocs-bio-containers-scaffold-main.zip)
+Use this link to [download the analysis scripts](https://github.com/opencasestudies/ocs-bio-containers-scaffold/archive/refs/heads/main.zip)
 
 You will want to "unzip", "extract", or "decompress" this file ([Mac instructions](https://support.apple.com/en-au/guide/mac-help/mchlp2528/mac), [Windows instructions](https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/zip-and-unzip-files)). You can move the resulting file or keep it in your Downloads folder, but **you will need to know where it is on your computer for the next step**.
 
