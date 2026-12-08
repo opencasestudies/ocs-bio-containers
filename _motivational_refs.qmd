@@ -1,9 +1,11 @@
 <!--
 This file creates a motivating resources reference box that lists citations motivating this case study.
 
-For citations that you want in this box
-1. add the bib entry for the citation to the resources/motivational_refs.bib file
-2. Use the citation key or bib ID for that reference (the one you'd use with an at sign for an in text citation), together with a short topic note about the resource with the `addNoteBefore()` function call below to add a short bolded description in front of the rendered citation
+For citations that you want in this box:
+1. Add the bib entry for the citation to the resources/motivational_refs.bib file
+2. Use `addNoteBefore()` function call below to add a bold descriptive header in front of the rendered citation. Arguments should be (1) the citation key or bib ID for that reference (the one you'd use with '@' for an in-text citation) and (2) a short topic note about the resource. Example: `addNoteBefore('Wright_etal_2024', 'Open Case Studies project:');`
+3. Ensure that each of your motivating references are referenced with the usual `@citation_key` approach within the `_motivation.qmd` file
+4. Do not edit other content in this file
 -->
 
 <!--
@@ -61,9 +63,8 @@ document.addEventListener("DOMContentLoaded", function() {
   }
 
   // Inject specific notes using the corresponding citation keys by calling the function defined above
-  addNoteBefore('Muller_Algavi_Borenstein_2022', 'Microbiome and metabolome data:');
-  addNoteBefore('Beaulieu-Jones_Greene_2017', 'Reproducibility and transparency:');
-  addNoteBefore('Tommaso_Palumbo_Chatzou_Prieto_Heuer_Notredame_2015', 'Containers:');
+  addNoteBefore('Wright_etal_2024', 'Open Case Studies project:');
+  addNoteBefore('Savonen_etal_2023', 'OTTR tool:');
   // Add or remove citation notes here as needed for each reference in resources/motivational_refs.bib following the pattern addNoteBefore('{Reference ID from .bib file}', '{Topic description}:');
 
 });
