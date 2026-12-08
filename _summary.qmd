@@ -1,28 +1,52 @@
 # **Summary**
-
 ***
-
 ## **Synopsis**
-
 ***
 
-In this case study, you’ve learned about why containerization is used as part of reproducible science workflows. You’ve been introduced to Docker, and learned procedures for creating and modifying containers. You’ve practiced using the "Dockerfile -(build)-> image -(mount and run)-> container" process to create an active, isolated environment where you can perform an analysis. For your analysis, you pulled an image and created a container from it, running scripts and inspecting output within the container; and you modified the Dockerfile to contain a new package, built a new image, created another container and ran additional scripts, inspecting and saving the output from those. Finally, you created a script to drive the whole analysis and reviewed what needed to be shared with a collaborator or team member so they could validate the process.
+<!--
+briefly recap everything that was covered in the case study from the motivation to the data analysis.
+Highlight conclusions made as well as limitations or future work to be done.
+-->
 
-Along the way, you’ve also learned about the advantages and challenges of containerization as well as secondary data resources and best practices for scientific project organization. We've seen that microbiome and metabolome data are combined to better understand the actual impact, not just the potential of the microorganisms within a microbiome. You've also learned that, in general, the greater the number of samples in a study, the higher the statistical power of a study, and more metabolites that are expected to be observed throughout the study.
+<!--
+Connect back to the main questions and what answers the analysis might have
+-->
 
-You've learned that containers aren't always necessary and in some cases might not be worth the hassle, but in other cases they are beneficial and worth the challenge to learn and incorporate into your work. Your needs may go beyond what's covered in this resource which focused on using local containerization to run an analysis where the scripts were located in and results were saved to a mounted volume. Beyond the decision of whether containers are the right choice for you and your downstream use/work, working with containers requires decisions throughout the process.
-
-```{r, echo = FALSE, fig.align = 'center', out.width = "100%", fig.alt = "Beyond the decision of whether containers are the right choice for you and your downstream use/work, working within the containerization process requires decisions: what you need available in your container; what can be shared and where; what files you'll need to mount (if any) when you run the container; whether you're running the container locally or remotely. This case study focuses on using containers to run an analysis locally (the bolded options), working with all parts of the containerization process."}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1EFnuBBFlqjod7S1OlOoj_9-29nPO3ZhL6iJ-Pf8xzpg/edit?slide=id.g3f98af6272b_0_12#slide=id.g3f98af6272b_0_12")
-```
+***
 
 ## **Summary Plot**
-
 ***
 
+<!--
+construct a plot here that summarizes the conclusions found in the data, if applicable
+(connecting to a main question if possible)
+-->
 
-```{r echo=FALSE, warning = FALSE, out.width=800, fig.alt = "Containers enhance reproducibility and scientific collaboration by providing a shareable and consistent computing environment. Multiple people in a team can contribute the software that they need for their part of the analysis into a visualization software container. This container can be stored on Docker Hub so they all can access it. Then the validator in the team can replicate everyone's work (perhaps data visualizations) using the same container without having to individually install the software from each team member."}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1Y2UAXo61mDtFkfToWYTIzcGzGfLzbpQ79I9ccD05A8c/edit?slide=id.p#slide=id.p")
+## **Decision Point Map**
+***
+
+<!--
+Use google slides to make a decision point map (use a separate google slide deck just for this slide). Link the decision points in your decision point map to decision point boxes throughout the case study (see the data import section for an example of a decision point box with an anchor above the box for linking). Download the decision point map as a pdf and add it to team's Google Drive, setting the sharing link such that anyone with the link can view the file. Copy and paste the URL, replacing the `src` option below. However, for that link, replace the "view?usp=drive_link" or equivalent part at the end of the URL with "preview". Adjust the "height" parameter to fit the size of your decision map. Otherwise the iframe will need to be scrolled, displaying only portions or bands of the image. Adjust the "border-top" size as well/as needed to make the border more even. This example is based on the version control decision point map, also see [this example](https://docs.google.com/presentation/d/1VvmzKWBNHWQZW7XkDh1X43Zjhf7eEBMGYr3ac_80sCA/edit?slide=id.p#slide=id.p) from the containers case study with a different format.
+
+
+-->
+
+Example with links to decision points
+
+```{=html}
+  <iframe src="https://drive.google.com/file/d/1kRFkqARG0TRLld9-K6UrT6P0OuG3dYyE/preview" width="100%" height="400px" allow="autoplay" style="border: none; border-top: 10px solid #000000"></iframe>
+```
+
+Testing longer format
+
+```{=html}
+  <iframe src="https://drive.google.com/file/d/15dY2OpEERZ0ZXJBGhSIKVtraMpmS-qBh/preview" width="100%" height="550px" allow="autoplay" style="border: none; border-top: 10px solid #000000"></iframe>
+```
+
+Testing another longer format
+
+```{=html}
+  <iframe src="https://drive.google.com/file/d/1fx_a4PYxUCUtE0heuNSdOCJMA_aUC4SX/preview" width="100%" height="535px" allow="autoplay" style="border: none; border-top: 10px solid #000000"></iframe>
 ```
 
 ***
