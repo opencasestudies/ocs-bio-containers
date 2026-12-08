@@ -1,18 +1,18 @@
 ---
-title: "**Biomedical Open Case Studies: {Fill In Title}**"
+title: "**Biomedical Open Case Studies: Using containers for collaborative, reproducible research**"
 lightbox: true
 bibliography: 
   main: resources/references.bib
   motivational: resources/motivational_refs.bib
 include-sections:
-  stat-los: false
+  stat-los: true
   lo-map: true
   data-import: true
-  data-exploration: false
+  data-exploration: true
   data-wrangling: true
   data-viz: true
   data-analysis: true
-  main-q-table: true
+  main-q-table: false
 ---
 
 <!--
@@ -60,6 +60,8 @@ The following css code enables the tabset sections to have light yellow by defau
 
 {{< include _context.qmd >}}
 
+{{< include _containers_intro.qmd >}}
+
 {{< include _data_description.qmd >}}
 
 {{< include _limitations.qmd >}}
@@ -105,6 +107,8 @@ The following css code enables the tabset sections to have light yellow by defau
 {{< include _main_qs_answers_table.qmd >}}
 
 :::
+
+{{< include _containers_troubleshooting.qmd >}}
 
 {{< include _suggested_hw.qmd >}}
 

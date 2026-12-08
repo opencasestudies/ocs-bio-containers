@@ -13,6 +13,14 @@ as well as any system or server requirements to work with the data
 
 <!-- this is how we add a tabset section that is not yellow -->
 
+:::{.disclaimer_box}
+::::{.disclaimer_box_header}
+Disclaimer
+::::
+::::{.inner_block}
+This case study is still under review by a team of experts. While it is complete and has undergone some review by experts, we are continuing to improve the case study. If you have any suggestions, please email us at <bioOCS@fredhutch.org>. This case study is scheduled to be finalized by December 1, 2026.
+::::
+:::
 ::: {.panel-tabset .white .frontmatter-tabs}
 
 #### Disclaimer
@@ -66,7 +74,7 @@ See the following example from a previous case study (prior to Motivation sectio
 GitHub repository
 ::::
 ::::{.inner_block}
-To access the GitHub repository for this case study see here: {LINK}
+To access the GitHub repository for this case study see here: [https://github.com/opencasestudies/ocs-bio-containers/](https://github.com/opencasestudies/ocs-bio-containers)
 ::::
 :::
 
@@ -81,11 +89,22 @@ If the data isn't in the main github repository, be sure to describe and link to
 Keywords
 ::::
 ::::{.inner_block}
-* **Keyword 1**: Brief description
-* **Keyword 2**: Short definition
-* **Keyword 3**: Quick note 
-* ...
-* **Keyword n**: Small background
+* **Containers**
+* **Docker**
+* **Dockerfile**
+* **Image**
+* **Volumes**
+* **Registries**
+* **Curated data resources**
+* **Secondary data**
+* **Data harmonization**
+* **Collaboration**
+* **Microbiome**
+* **Metabolome**
+* **Metabolites**
+* **Scatter plots**
+* **Spearman correlation**
+* **Reproducibility**
 
 <!-- Note that keywords should be the types of words that you'd use for a conference abstract or grant submission; focus on the emerging tech or best practice that is being covered as well as the specific part of the task/analysis/visualization that is being shown. Just a quick way to overview what skills/topics are part of the case study -->
 
@@ -100,19 +119,24 @@ Case study reviewers
 ::::
 ::::{.inner_block}
 
-* [Reviewer 1] provided their expert review throughout the development of this case study for the __ topic.
-* [Reviewer 2] provided their expert review in the planning, analysis, and narrative phases of development of this case study for the __ topic.
+* [Candace Savonen] provided their expert review throughout the development of this case study for the containerization topic.
+* [Casey Greene] and [Emma Lathouwers] provided their expert review in the planning, analysis, and narrative phases of development of this case study for the containerization topic.
+* [Drew Jones] provided their expert review in the planning, analysis, and narrative phases of development of this case study for the biological concepts and applications of containers topic.
+* [Jeff Leek] provided their expert review in the planning phase of development of this case study for the containerization topic.
 * Ethicist [Jodyn Platt] provided their expert review of the ethical considerations of the case study.
-* [Reviewer q] provided their expert review on the educational strategies used throughout this case study.
+* [Leonardo Collado-Torres] provided their expert review on the educational strategies used throughout this case study.
 
 <!--
 Author information
 -->
 
-[Reviewer 1]: some_url.html
-[Reviewer 2]: some_other_url.html
+[Candace Savonen]: https://www.cansavvy.com/
+[Casey Greene]: https://greenelab.com/members/casey-greene.html
+[Emma Lathouwers]: https://greenelab.com/members/emma-lathouwers.html
+[Drew Jones]: https://med.nyu.edu/faculty/drew-r-jones
+[Jeff Leek]: https://jtleek.com/
 [Jodyn Platt]: https://sph.umich.edu/faculty-profiles/platt-jodyn.html 
-[Reviewer q]: final_url.html
+[Leonardo Collado-Torres]: https://lcolladotor.github.io/
 
 ::::
 :::

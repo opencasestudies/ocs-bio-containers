@@ -6,8 +6,7 @@ See image here for example: https://www.opencasestudies.org/ocs-bio-version-cont
 -->
 
 :::{.outline }
-```{r, fig.alt="Version control can help you keep track of changes over time, simplifying collaboration and letting you easily return to a previous version.", echo = FALSE, fig.align = "center"}
-ottrpal::include_slide("https://docs.google.com/presentation/d/1dVlbb-CMqwnDu76bsForw-inZUpXmmNRyHz3s-yZSJ0/edit?slide=id.p#slide=id.p")
+ottrpal::include_slide("https://docs.google.com/presentation/d/1Y2UAXo61mDtFkfToWYTIzcGzGfLzbpQ79I9ccD05A8c/edit?slide=id.p#slide=id.p")
 ```
 :::
 
