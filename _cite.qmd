@@ -15,9 +15,9 @@ Isaac, Kathryn J. and Teichman, Sarah, and Thomas, Oshane O. and Hoffman, Ava M.
 
 Attributions follow the CRediT framework and are defined in [this document](https://zenodo.org/records/18421449).
 
-- **[Kathryn J. Isaac]**: Conceptualization (equal); formal analysis (lead); methodology (lead); writing - original draft (lead).
-- **[Sarah Teichman]**: 
-- **[Oshane O. Thomas]**: 
+- **[Kathryn J. Isaac]**: Conceptualization (equal); formal analysis (lead); methodology (lead); writing - original draft (lead) and review & editing (equal); software (lead development and review & editing).
+- **[Sarah Teichman]**: Writing - review & editing (equal); visualization; software (simulation for a figure); validation.
+- **[Oshane O. Thomas]**: Writing - review & editing (equal); software (original drafts of Dockerfile and analysis scripts).
 - **[Ava M. Hoffman]**: Funding acquisition (equal); supervision (equal); writing - review and editing (equal).
 - **[Carrie Wright]**: Conceptualization (equal); funding acquisition (equal); supervision (equal); writing - review and editing (equal). 
 - 

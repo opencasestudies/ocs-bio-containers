@@ -23,7 +23,7 @@ ottrpal::include_slide("https://docs.google.com/presentation/d/1Y2UAXo61mDtFkfTo
 
 ## **Decision Point Map**
 ***
-
+Beyond the decision of whether containers are the right choice for you and your downstream use/work, working within the containerization process requires decisions: what you need available in your container; what can be shared and where; what files you'll need to mount (if any) when you run the container; whether you're running the container locally or remotely. This case study focuses on using containers to run an analysis locally (the bolded options in the image below), working with all parts of the containerization process.
 ```{=html}
   <iframe src="https://drive.google.com/file/d/15dY2OpEERZ0ZXJBGhSIKVtraMpmS-qBh/preview" width="100%" height="550px" allow="autoplay" style="border: none; border-top: 10px solid #000000"></iframe>
 ```

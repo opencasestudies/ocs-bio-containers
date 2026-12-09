@@ -124,7 +124,7 @@ Case study reviewers
 * [Drew Jones] provided their expert review in the planning, analysis, and narrative phases of development of this case study for the biological concepts and applications of containers topic.
 * [Jeff Leek] provided their expert review in the planning phase of development of this case study for the containerization topic.
 * Ethicist [Jodyn Platt] provided their expert review of the ethical considerations of the case study.
-* [Leonardo Collado-Torres] provided their expert review on the educational strategies used throughout this case study.
+* [Leonardo Collado-Torres] provided their expert review on the data science educational strategies used throughout this case study.
 
 <!--
 Author information
@@ -318,6 +318,6 @@ While these case studies follow similar formats and include the same sections an
 <!--
 Describe what is unique about this case study, or remove this paragraph!*
 -->
-
+Rather than describing and working with complex data generated from emerging tech, this case study focuses on data science best practices, specifically containerization of an analysis, and data handling within that context. As such, each activity section has two portions with activities specific to the containerization process ("Configure the container") and activities for utilizing containers for an analysis ("Put the container to work"). These activity subsections are described within the [Packages and Setup section of the case study](https://www.opencasestudies.org/ocs-bio-containers/#packages-and-setup) and are not independent: the containerization process steps are necessary for utilizing a container for the analysis and steps of the analysis inform the containerization process or needs.
 :::
 
