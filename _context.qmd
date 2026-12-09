@@ -39,8 +39,6 @@ For more details on how mass spectrometry works:
 ottrpal::include_slide("https://docs.google.com/presentation/d/1EFnuBBFlqjod7S1OlOoj_9-29nPO3ZhL6iJ-Pf8xzpg/edit?slide=id.h31dd1dc71da8ecc5_0_165#slide=id.h31dd1dc71da8ecc5_0_165")
 ```
 
-:::{.emphasis_block}
-
 <details><summary>More metabolite terminology</summary>
 
 Metabolites may be {{< glossary "Endogenous" display="endogenous" >}} or {{< glossary "Exogenous" display="exogenous" >}} depending on their origin. Endogenous metabolites originate from the organism or source of the sample, while exogenous metabolites originate from outside of the organism / source of the sample. Metabolites may be classified as either {{< glossary "Primary" display="primary" >}} or {{< glossary "Secondary" display="secondary" >}} metabolites. Primary metabolites are required for the life-cycle: growth, development, and reproduction; and secondary metabolites are used for non-life cycle tasks such as communication, signaling, or defense. Note that within the context of the {{< glossary "Microbiome" display="microbiome" >}}, a "secondary metabolite" has an additional meaning besides referring to metabolites that are used for non-life cycle tasks. Secondary metabolites may also refer to metabolites that are from the primary "host" system but are then re-metabolized by the microbiome [@Liu_Tan_Cheng_Zhang_Feng_Peng_2022]. Additionally, metabolites may be water-soluble or water-insoluble, each requiring their own sample extraction techniques [@Lu_Su_Klein_Lewis_Fiehn_Rabinowitz_2017]. 
@@ -50,8 +48,6 @@ In human fecal samples, a mixture of metabolites would be expected -- both endog
 Historically, the "low-molecular weight" part of the definition of metabolites has been thresholded with a cutoff for molecules: <1500 {{< glossary "Daltons" >}} in {{< glossary "Molecular weight" display="molecular weight" >}}. A recent article [@Moreno-Ulloa_2026] proposed a re-definition of metabolites that no longer restricts their identity based on size. However, this definition does not seem to be a widely accepted by the field at this time.
 
 </details>
-
-:::
 
 To aide the downstream data processing (because of the vast number of metabolites that have been discovered and studied, their possible locations, and their many associations with different {{< glossary "Signaling pathways" display ="signaling">}}, {{< glossary "Gene-regulatory pathways" display="gene-regulatory" >}}, and {{< glossary "Metabolic pathways" display="metabolic pathways" >}} or disease implications), dedicated {{< glossary "Reference databases" display="reference databases" >}} with known metabolites and related information were developed and are maintained by the scientific community. Some of these databases provide specialized metabolite information across a range of organisms where these metabolites would be found such as spectra from NMR or MS experiments (e.g., MassBank of North America or MoNA) [@MassBank], names, structural, or chemical information about a specific class of metabolite (e.g., LIPID MAPS) [@Conroy_etal_2024], or metabolic pathways/networks (e.g., [Kyoto Encyclopedia of Genes and Genomes](https://www.genome.jp/kegg/) or {{< glossary "KEGG" >}}) [@Kanehisa_Goto_2000; @Kanehisa_etal_2025]. Other databases provide more comprehensive, but organism-specific information (e.g., the [Human Metabolome Database](https://www.hmdb.ca/) or {{< glossary "HMDB" >}} [@Wishart_etal_2009]).
 
@@ -113,7 +109,6 @@ Curated data resources are useful for a variety of tasks such as:
 * {{< glossary "Benchmarking" >}} tools
 * Comparing findings from an analysis with those obtained from a different dataset (e.g., evaluating the {{< glossary "Replicability" display ="replicability">}} and {{< glossary "Generalizability" display ="generalizability">}} of the research) [@Schloss_2018]
 
-:::{.emphasis_block}
 <details><summary>Why does a higher number of samples lead to higher power?</summary>
 
 :::{.definition_box}
@@ -206,7 +201,6 @@ make_power_plot(n = 100, color = "#7C3AED")
 However, researchers can't just keep collecting data from more and more patients [@Andrade_2020]. This would be an inefficient use of time and resources. On the other hand, collecting too few samples leads to under-powered science and failures to replicate scientific findings may sometimes be due to under-powered studies [@Krzywinski_Altman_2013]. Curated data resources can help to increase the sample size of a study without the researchers having to collect more new data.
 
 </details>
-:::
 
 <!--
 Adapt figure from [this resource](https://web.ma.utexas.edu/users/mks/statmistakes/powersamplesize.html) or the @Krzywinski_Altman_2013 review to show this power concept.

@@ -97,8 +97,6 @@ Using the `tidyverse`, we will wrangle the extracted version of Table 1. This sc
 {{< include resources/analysis_scripts/02_wrangle.R >}}
 ```
 
-:::{.emphasis_block}
-
 <details><summary>What is this script doing?</summary>
 
 Lines 1-5 of the script are setup lines including the script's shebang in line 1 and loading necessary packages in lines 3-5. The `here` package will be used to build relative input and output file paths on lines 7, 44, 50, and 53. The `tidyverse` is used to pipe the data from function to function (with `%>%`) and for functions like `rename` from the package `dplyr`, [`mutate` from `dplyr` (to create new columns)](https://dplyr.tidyverse.org/reference/mutate.html), `filter` from `dplyr`, and `select` from `dplyr` throughout the script. The `readr` package will be used to write an output `csv` file on line 52.
@@ -138,8 +136,6 @@ The rest of the script is used to output information about the wrangled data or 
 * Lines 52-54 save the wrangled data as a `.csv` file.
 
 </details>
-
-:::
 
 To run this script in the running container in order to wrangle the data, follow these steps:
 
@@ -204,7 +200,7 @@ library(dplyr)
 url <- "https://raw.githubusercontent.com/opencasestudies/ocs-bio-containers-analysis/refs/heads/main/wrangle_data/wrangled/wrangled_data.csv"
 
 table1_extract <- read_csv(url)
-table1_extract %>% print(n=14)
+table1_extract %>% print(width = Inf)
 
 ```
 
@@ -283,8 +279,6 @@ labels               | `dataset_name`
 
 But if we make two separate scatter plots, they will be two separate plots/files that won't be displayed next to each other unless we use design software like Illustrator to combine them later. Certain R packages allow you to combine plots and display them with each other. So let's "wrangle" the Dockerfile to include a package that will let us do that: `patchwork`.
 
-:::{.emphasis_block}
-
 <details><summary>Why can't we just run the data visualization scripts in our current running container?</summary>
 
 Our current running container has several packages available to us, but `patchwork` is not one of them. If you want to verify this, type `Rscript -e "library(patchwork)"` in your running container (specifically in the "Exec" tab for Docker Desktop). You will see an error message.
@@ -293,9 +287,6 @@ Our current running container has several packages available to us, but `patchwo
 Execution halted
 
 </details>
-
-:::
-
 
 ## Configure the container
 
@@ -333,8 +324,6 @@ Modify the Dockerfile, then build, share, and run an image | All software we use
 
 Wanting to make sure that we're practicing reproducibility best practices when working with containers, especially in a team environment, we're going to add a package to our container by modifying the Dockerfile, rebuilding the image, and running the container from the new image.
 
-::: {.emphasis_block}
-
 <details><summary>How would you install an R package from CRAN within a running container?</summary>
 
 In the running container (specifically in the "Exec" tab for Docker Desktop), you could use `Rscript -e "install.packages('patchwork')"` to install the `patchwork` package -- replacing 'patchwork' with any other package available on CRAN. 
@@ -344,8 +333,6 @@ The [examples provided in this "Containers for Scientists" course from the ITN](
 **It is best practice to modify the Dockerfile that specifies the image used to create the container in order to add package(s) to a container.**
 
 </details>
-
-:::
 
 ### Adding a package
 
@@ -386,7 +373,6 @@ Several CRAN packages are already being installed in this Dockerfile. You can ju
 
 * Save the modified Dockerfile without changing the name of the file. Ensure that it has no file extension and is just called "Dockerfile".
 
-:::{.emphasis_block}
 <details><summary>Your modified Dockerfile should look like...</summary>
 
 ```{.dockerfile filename="Dockerfile"}
@@ -395,12 +381,10 @@ Several CRAN packages are already being installed in this Dockerfile. You can ju
 
 Note that if we were to do this from scratch:
 
-* We would create a new a "Text file" if Dockerfile was not an option (which it most likely will not be).  
+* We would create a new "Text file" if Dockerfile was not an option (which it most likely will not be).  
 * We would name the file "Dockerfile" with no file extension in the filename.
 
 </details>
-:::
-
 
 ### Docker through a CLI
 
@@ -434,7 +418,6 @@ Several CRAN packages are already being installed in this Dockerfile. You can ju
 
 * Save the modified Dockerfile without changing the name of the file. Ensure that it has no file extension and is just called "Dockerfile".
 
-:::{.emphasis_block}
 <details><summary>Your modified Dockerfile should look like...</summary>
 
 ```{.dockerfile filename="Dockerfile"}
@@ -442,11 +425,10 @@ Several CRAN packages are already being installed in this Dockerfile. You can ju
 ```
 Note that if we were to do this from scratch:
 
-* We would create a new a "Text file" if Dockerfile was not an option (which it most likely will not be).  
+* We would create a new "Text file" if Dockerfile was not an option (which it most likely will not be).  
 * We would name the file "Dockerfile" with no file extension in the filename.
 
 </details>
-:::
 
 :::
 

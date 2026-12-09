@@ -68,7 +68,6 @@ Within Docker Desktop, we can search for images of containers from Docker Hub.
 ottrpal::include_slide("https://docs.google.com/presentation/d/1EFnuBBFlqjod7S1OlOoj_9-29nPO3ZhL6iJ-Pf8xzpg/edit?slide=id.h4f02b11d487195ec_37_0#slide=id.h4f02b11d487195ec_37_0")
 ```
 
-:::{.emphasis_block}
 <details><summary>FAQ: My Docker Desktop doesn't match this illustration</summary>
 
 :::{.disclaimer_box}
@@ -81,7 +80,6 @@ The instructions and visuals provided for interacting with Docker Desktop (throu
 :::
 
 </details>
-:::
 
 * Find `bioocs/ocs-bio-containers-base`. Its description will read "BioOCS Containers Case Study companion container image - for the beginning activities." Note that there are two similar containers. Please select the one that says **"beginning activities"**.
 * Click on that card. 
@@ -340,8 +338,6 @@ Reducing manual steps by automating them is an important step towards more repro
 {{< include resources/analysis_scripts/01_extract_data.R >}}
 ```
 
-::: {.emphasis_block}
-
 <details><summary>What is this script doing?</summary>
 
 Lines 1-5 of the script are setup lines including the script's {{< glossary Shebang display="shebang" >}} in line 1 and loading necessary packages in lines 3-5. The `tabulapdf`  package will be used to extract a table from the PDF starting on line 8.  The `here`  package will be used to build output file paths on lines 19, 27, and 31.  The `readr` package will be used to write an output `csv` file on line 30. Notice in this script we don't load the `tidyverse` package because we don't need anything from it besides `readr`. This makes our script leaner by not loading packages that will go unused.
@@ -358,8 +354,6 @@ The rest of the script is used to output information about the extracted data or
 * Lines 30-32 save the extracted table as a `.csv` file.
 
 </details>
-
-:::
 
 :::{.think_question}
 ::::{.think_question_header}

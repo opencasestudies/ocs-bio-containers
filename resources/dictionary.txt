@@ -27,6 +27,8 @@ CLI
 coenzymes
 Coenzymes
 Collab
+Collado
+CRediT
 css
 custimization
 cwrigh
@@ -128,6 +130,7 @@ PowerShell
 pre
 prereq
 Proteomics
+px
 quarto
 qmd
 Rator's
@@ -148,6 +151,7 @@ RStudio
 Sandboxed
 Savonen
 Scripps
+sessioninfo
 shortcode
 signup
 Snakemake
