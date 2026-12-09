@@ -114,7 +114,6 @@ ottrpal::include_slide("https://docs.google.com/presentation/d/1EFnuBBFlqjod7S1O
 
 Images are much larger than Dockerfiles (often Gigabytes (GB) in size) because they contain the actual software libraries. Although images are not as readable as Dockerfiles, images are the main way that containers are shared (typically using registries which will be discussed next). Because images are the main way that containers are shared and they tend to be large already, it's an important best practice when working with containers to keep a container "minimal" -- being careful to include only what you need. Larger images require more storage space, may require more memory, take longer to "build" and "pull" (slowing down a project), and pose greater security vulnerabilities because they include more content. Smaller images are also easier to debug and maintain.
 
-:::{.emphasis_block}
 <details><summary>Picking base images and keeping an image "minimal"</summary>
 
 Picking the right base image when writing a Dockerfile requires a balance: finding one that has the packages/ecosystem you need while not including too many extraneous components you don't need (i.e., compatibility vs size).
@@ -127,7 +126,6 @@ When defining what your container should look like, there are two important cons
 Some base images on Docker Hub (such as Python) provide [`slim`](https://hub.docker.com/_/python#pythonversion-slim) or [`alpine`](https://hub.docker.com/_/python#pythonversion-alpine) options that are scaled down in what they include and are helpful when size is a major concern. However, they may also cause compatibility issues if you need to install and use some additional packages. 
 
 </details>
-:::
 
 ### Registries
 
@@ -189,7 +187,6 @@ ottrpal::include_slide("https://docs.google.com/presentation/d/1EFnuBBFlqjod7S1O
 
 If your institution has strict security configurations set on your machine (possibly due to sensitive data), you may not be able to mount volumes when running a Docker container. This is because Docker as a tool (in its current default mode by itself) requires root-level permissions and this goes against the [principle of least privilege](https://hutchdatascience.org/Ethical_Data_Handling_for_Cancer_Research/data-security.html#the-principal-of-least-privilege), an important consideration for data management. 
 
-:::{.emphasis_block}
 <details><summary>Alternatives for machines with strict security configurations</summary>
 
 * [Podman](https://podman.io/) may be able to be used and has many similarities to Docker while more closely aligning with the principle of least privilege.
@@ -199,7 +196,6 @@ If your institution has strict security configurations set on your machine (poss
 Be sure to use what is permitted and supported by your institution.
 
 </details>
-:::
 
 ### Vocabulary Summary
 
@@ -214,11 +210,7 @@ In summary, Dockerfiles are text-based scripts that contain commands defining ho
 
 In this section we use several analogies to help you understand the process of creating and using containers. Explore the tabs in the drop-down box to see which analogy resonates the most with you.
 
-::: {.emphasis_block}
-
 <details><summary><b>Containerization Analogies</b></summary>
-
-
 
 ::: {.panel-tabset .white}
 
@@ -288,8 +280,6 @@ ottrpal::include_slide("https://docs.google.com/presentation/d/1EFnuBBFlqjod7S1O
 :::
 
 </details>
-
-:::
 
 <!--
 Will embed a survey to ask learners to suggest other analogies.
