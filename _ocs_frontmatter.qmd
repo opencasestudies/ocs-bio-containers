@@ -245,11 +245,6 @@ All images:
 * have screen-readable alt text which can also be viewed by hovering over an image for several seconds.
 * can be enlarged by clicking on the image.
  
-
-<!--
-Fill in links to objective map and continued learning section above and to decision map within the decision point box below, and then delete this paragraph. 
--->
-
 <details><summary>Click here to learn more about the format of this case study:</summary>
 
 :::: {.panel-tabset}
