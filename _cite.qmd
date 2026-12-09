@@ -19,8 +19,7 @@ Attributions follow the CRediT framework and are defined in [this document](http
 - **[Sarah Teichman]**: Writing - review & editing (equal); visualization; software (simulation for a figure); validation.
 - **[Oshane O. Thomas]**: Writing - review & editing (equal); software (original drafts of Dockerfile and analysis scripts).
 - **[Ava M. Hoffman]**: Funding acquisition (equal); supervision (equal); writing - review and editing (equal).
-- **[Carrie Wright]**: Conceptualization (equal); funding acquisition (equal); supervision (equal); writing - review and editing (equal). 
-- 
+- **[Carrie Wright]**: Conceptualization (equal); funding acquisition (equal); supervision (equal); writing - review and editing (equal).
 
 The infrastructure for this case study comes from the [BioOCS Case Study Template](https://github.com/opencasestudies/ocs-template-quarto) and was developed and maintained by [Kathryn J. Isaac], [Sarah Teichman], and [Carrie Wright]. The template was built using [OTTR](https://www.ottrproject.org/). 
 
