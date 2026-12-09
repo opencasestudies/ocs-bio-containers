@@ -18,7 +18,6 @@ Attributions follow the CRediT framework and are defined in [this document](http
 - **[Kathryn J. Isaac]**: Conceptualization (equal); formal analysis (lead); methodology (lead); writing - original draft (lead).
 - **[Sarah Teichman]**: 
 - **[Oshane O. Thomas]**: 
-- ... 
 - **[Ava M. Hoffman]**: Funding acquisition (equal); supervision (equal); writing - review and editing (equal).
 - **[Carrie Wright]**: Conceptualization (equal); funding acquisition (equal); supervision (equal); writing - review and editing (equal). 
 - 
