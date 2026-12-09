@@ -381,7 +381,7 @@ Several CRAN packages are already being installed in this Dockerfile. You can ju
 
 Note that if we were to do this from scratch:
 
-* We would create a new a "Text file" if Dockerfile was not an option (which it most likely will not be).  
+* We would create a new "Text file" if Dockerfile was not an option (which it most likely will not be).  
 * We would name the file "Dockerfile" with no file extension in the filename.
 
 </details>
@@ -425,7 +425,7 @@ Several CRAN packages are already being installed in this Dockerfile. You can ju
 ```
 Note that if we were to do this from scratch:
 
-* We would create a new a "Text file" if Dockerfile was not an option (which it most likely will not be).  
+* We would create a new "Text file" if Dockerfile was not an option (which it most likely will not be).  
 * We would name the file "Dockerfile" with no file extension in the filename.
 
 </details>
