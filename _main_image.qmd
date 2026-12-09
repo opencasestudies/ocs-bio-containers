@@ -4,4 +4,7 @@ ottrpal::include_slide("https://docs.google.com/presentation/d/1Y2UAXo61mDtFkfTo
 ```
 :::
 
+<!--
+please keep the following \ for a line break between the image and disclaimers
+-->
 \
