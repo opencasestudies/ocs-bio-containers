@@ -123,7 +123,7 @@ Case study reviewers
 * [Casey Greene] and [Emma Lathouwers] provided their expert review in the planning, analysis, and narrative phases of development of this case study for the containerization topic.
 * [Drew Jones] provided their expert review in the planning, analysis, and narrative phases of development of this case study for the biological concepts and applications of containers topic.
 * [Jeff Leek] provided their expert review in the planning phase of development of this case study for the containerization topic.
-* Ethicist [Jodyn Platt] provided their expert review of the ethical considerations of the case study.
+* Ethicist [Jodyn Platt] provided their expert review of the ethical considerations and limitations of the case study.
 * [Leonardo Collado-Torres] provided their expert review on the data science educational strategies used throughout this case study.
 
 <!--
