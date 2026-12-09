@@ -7,7 +7,7 @@ The reference block (specifically the inner_block) should be updated to reflect 
 To cite this case study, please use:
 ::::
 ::::{.inner_block}
-Isaac, Kathryn J and Teichman, Sarah, and Thomas, Oshane O and Hoffman, Ava M and Wright, Carrie. (2026). [https://github.com/opencasestudies/ocs-bio-containers/](https://github.com/opencasestudies/ocs-bio-containers). Using containers for collaborative, reproducible research (Version v1.0.0)
+Isaac, Kathryn J. and Teichman, Sarah, and Thomas, Oshane O. and Hoffman, Ava M. and Wright, Carrie. (2026). [https://github.com/opencasestudies/ocs-bio-containers/](https://github.com/opencasestudies/ocs-bio-containers). Using containers for collaborative, reproducible research (Version v1.0.0).
 ::::
 :::
 
@@ -19,7 +19,7 @@ Attributions follow the CRediT framework and are defined in [this document](http
 - **[Sarah Teichman]**: 
 - **[Oshane O. Thomas]**: 
 - ... 
-- **[Ava Hoffman]**: Funding acquisition (equal); supervision (equal); writing - review and editing (equal).
+- **[Ava M. Hoffman]**: Funding acquisition (equal); supervision (equal); writing - review and editing (equal).
 - **[Carrie Wright]**: Conceptualization (equal); funding acquisition (equal); supervision (equal); writing - review and editing (equal). 
 - 
 
@@ -31,6 +31,6 @@ Author Info
 
 [Sarah Teichman]: https://svteichman.github.io/
 [Kathryn J. Isaac]: https://kweav.github.io/
-[Ava Hoffman]: https://avahoffman.com/
+[Ava M. Hoffman]: https://avahoffman.com/
 [Carrie Wright]: https://carriewright11.github.io/
 [Oshane O. Thomas]: https://oothomas.github.io/
